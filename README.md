@@ -20,3 +20,7 @@ Création des fonctions tests : terminé
 Programmation en logique binaire (principe de sur-correction constante) : terminée
 
 Programmation en logique analogique (s'adapter parfaitement à la courbe en fonction des nuances de gris) : terminé
+
+## Etape 6 : Programmation
+
+Le robot fonctionne et respecte entièrement le cahier des charges
